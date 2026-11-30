@@ -125,3 +125,13 @@ h3 { margin-bottom: 4px; }
   border: 1px solid var(--border);
   border-radius: 8px;
 }
+main.wide { max-width: 1000px; }
+
+.button.secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  margin-left: 8px;
+}
+
+.cv-frame { height: 85vh; display: block; }
