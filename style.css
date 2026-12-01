@@ -31,7 +31,7 @@ body {
 }
 
 a { color: var(--accent); text-decoration: none; font-weight: 600; }
-a:hover { text-decoration: underline wavy; text-underline-offset: 4px; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Navigation ---------- */
 nav {
@@ -198,4 +198,31 @@ h3 { margin: 0 0 4px; font-size: 1.15rem; }
   border: 3px solid var(--accent-soft);
   border-radius: 18px;
   box-shadow: 6px 6px 0 var(--accent-soft);
+}
+/* ---------- Home page: photo on left, writeup on right ---------- */
+main.home {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+main.home .links {
+  flex-direction: column;
+  max-width: 220px;
+  margin: 18px auto 0;
+}
+main.home .links a { text-align: center; }
+
+main.home .bio { margin-top: 10px; }
+
+/* on phones, stack everything again */
+@media (max-width: 800px) {
+  main.home { grid-template-columns: 1fr; gap: 28px; }
+  main.home .links {
+    flex-direction: row;
+    max-width: none;
+    margin: 18px 0 0;
+  }
 }
