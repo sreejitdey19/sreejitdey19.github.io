@@ -209,11 +209,17 @@ main.home {
 }
 
 main.home .links {
-  flex-direction: column;
-  max-width: 220px;
-  margin: 18px auto 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: none;
+  margin: 18px 0 0;
 }
-main.home .links a { text-align: center; }
+main.home .links a {
+  padding: 6px 16px;
+  font-size: 0.9rem;
+}
 
 main.home .bio { margin-top: 10px; }
 
